@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07152e">
+<title>HOME FIFA - Download</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: white;
+  min-height: 100vh;
+  background: repeating-linear-gradient(
+    110deg,
+    #07152e 0px,
+    #07152e 65px,
+    #0a1b38 65px,
+    #0a1b38 125px
+  );
+}
+
+header {
+  padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.logo-text {
+  font-weight: 900;
+  font-size: 23px;
+}
+
+.logo-text span {
+  color: #31f3ad;
+}
+
+.status {
+  color: #31f3ad;
+  border: 1px solid #31f3ad;
+  padding: 9px 14px;
+  border-radius: 30px;
+  font-size: 12px;
+}
+
+main {
+  max-width: 1000px;
+  margin: 35px auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.logo {
+  width: 100%;
+  max-width: 430px;
+  border-radius: 18px;
+  display: block;
+  margin: auto;
+  box-shadow: 0 15px 50px #0008;
+}
+
+h1 {
+  font-size: clamp(40px, 7vw, 65px);
+  font-style: italic;
+  margin-bottom: 18px;
+}
+
+h1 span {
+  color: #31f3ad;
+}
+
+.description {
+  color: #b7c6dd;
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.tags {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.tag {
+  background: #102b50;
+  border: 1px solid #24466c;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 13px;
+}
+
+.tag strong {
+  display: block;
+  color: #31f3ad;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.download {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  background: #31f3ad;
+  color: #052039;
+  padding: 19px;
+  font-size: 18px;
+  font-weight: 900;
+  border-radius: 13px;
+  transition: .2s;
+  box-shadow: 0 5px 25px #31f3ad35;
+}
+
+.download:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px #31f3ad66;
+}
+
+.file-info {
+  text-align: center;
+  color: #9aabc6;
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+section {
+  max-width: 1000px;
+  margin: 15px auto 40px;
+  padding: 20px;
+}
+
+.card {
+  background: #0c2343;
+  border: 1px solid #1d4168;
+  border-radius: 16px;
+  padding: 25px;
+}
+
+.card h2 {
+  color: #31f3ad;
+  margin-bottom: 15px;
+}
+
+.card p {
+  color: #b7c6dd;
+  line-height: 1.8;
+}
+
+footer {
+  text-align: center;
+  color: #879bb9;
+  font-size: 12px;
+  padding: 25px;
+}
+
+@media(max-width: 700px) {
+  main {
+    grid-template-columns: 1fr;
+    text-align: center;
+    margin-top: 10px;
+    gap: 30px;
+  }
+
+  .logo {
+    max-width: 340px;
+  }
+
+  .tags {
+    justify-content: center;
+  }
+
+  header {
+    padding: 18px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo-text">HOME <span>FIFA</span></div>
+  <div class="status">● DISPONÍVEL</div>
+</header>
+
+<main>
+
+  <div>
+    <img
+      class="logo"
+      src="data:image/png;base64,LOGO_BASE64"
+      alt="Logo HOME FIFA"
+    >
+  </div>
+
+  <div>
+    <h1>HOME <span>FIFA</span></h1>
+
+    <p class="description">
+      Prepare-se para entrar em campo!
+      O HOME FIFA é um jogo de futebol não oficial,
+      apresentado aqui para quem gosta de futebol
+      e quer experimentar o jogo.
+      Baixe a versão 1.0 para Android!
+    </p>
+
+    <div class="tags">
+      <div class="tag">
+        <strong>1.0</strong>
+        Versão
+      </div>
+
+      <div class="tag">
+        <strong>Android</strong>
+        Plataforma
+      </div>
+
+      <div class="tag">
+        <strong>Futebol</strong>
+        Categoria
+      </div>
+    </div>
+
+    <a
+      class="download"
+      href="home_fifa.apk"
+      download="HOME_FIFA_1.0.apk"
+    >
+      ⬇ BAIXAR HOME FIFA
+    </a>
+
+    <div class="file-info">
+      Arquivo APK • Aproximadamente 5,1 MB • Versão 1.0
+    </div>
+  </div>
+
+</main>
+
+<section>
+  <div class="card">
+    <h2>⚽ Sobre o jogo</h2>
+
+    <p>
+      O HOME FIFA é um jogo de futebol não oficial.
+      Entre no clima do futebol e conheça essa versão
+      para Android.
+      <br><br>
+      <strong style="color:#31f3ad">Informações do jogo:</strong>
+      <br>
+      Nome: HOME FIFA
+      <br>
+      Versão: 1.0
+      <br>
+      Categoria: Futebol
+      <br>
+      Plataforma: Android
+      <br>
+      Formato: APK
+    </p>
+  </div>
+</section>
+
+<footer>
+  HOME FIFA © 2026
+  <br><br>
+  Projeto independente. Não oficial e sem afiliação com a EA SPORTS ou FIFA.
+</footer>
+
+</body>
+</html>
